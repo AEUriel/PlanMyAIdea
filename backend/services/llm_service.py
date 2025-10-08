@@ -1,17 +1,34 @@
-import ollama
-from dotenv import load_dotenv
+#Memory for single sesion and persistance only when the backend is running
+#TODO: Change memory managment, test LangGraph stuff of others types of memory
+#TODO: Persistance on db
+
 import os
+from dotenv import load_dotenv
+from langchain_ollama import OllamaLLM
+from langchain.chains import LLMChain
+from langchain.memory import ConversationBufferMemory
+from langchain_core.prompts.chat import ChatPromptTemplate, HumanMessagePromptTemplate, MessagesPlaceholder
 
 load_dotenv()
 
-model = os.getenv('MODEL_NAME')
+prompt = ChatPromptTemplate(
+    [
+        MessagesPlaceholder(variable_name="chat_history"),
+        HumanMessagePromptTemplate.from_template("{text}"),
+    ]
+)
 
-def query_llm(prompt: str, model: str) -> str:
+memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+
+chat_chain = LLMChain(
+    llm=OllamaLLM(model=os.getenv('MODEL_NAME')),
+    prompt=prompt,
+    memory=memory,
+)
+
+def query_llm(user_prompt: str) -> str:
     """
     Send prompt to local LLM with Ollama and return response
     """
-    response = ollama.chat(
-        model=model,
-        messages=[{"role": "user", "content": prompt}]
-    )
-    return response["message"]["content"]
+    response = chat_chain.invoke({"text": user_prompt})
+    return response["text"]
