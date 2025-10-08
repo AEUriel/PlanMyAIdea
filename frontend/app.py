@@ -3,12 +3,16 @@ import streamlit as st
 import random
 import time
 import requests
+from dotenv import load_dotenv
+import os
 
-API_URL = "http://localhost:8000/api/chat"
+load_dotenv()
+
+
+api_url = os.getenv('API_URL')
 
 def response_generator(prompt):
-    response = requests.post(API_URL, json={"message": prompt})
-
+    response = requests.post(api_url, json={"message": prompt})
     
     if response.status_code == 200:
         data = response.json()
