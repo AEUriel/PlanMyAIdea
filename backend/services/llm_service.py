@@ -7,12 +7,19 @@ from dotenv import load_dotenv
 from langchain_ollama import OllamaLLM
 from langchain.chains import LLMChain
 from langchain.memory import ConversationBufferMemory
-from langchain_core.prompts.chat import ChatPromptTemplate, HumanMessagePromptTemplate, MessagesPlaceholder
+from langchain_core.prompts import (
+    ChatPromptTemplate,
+    SystemMessagePromptTemplate,
+    HumanMessagePromptTemplate,
+    MessagesPlaceholder
+)
+from prompt_factory import ideation_prompt
 
 load_dotenv()
-
+system_message_prompt = ideation_prompt.system_prompt
 prompt = ChatPromptTemplate(
     [
+        SystemMessagePromptTemplate.from_template(system_message_prompt),
         MessagesPlaceholder(variable_name="chat_history"),
         HumanMessagePromptTemplate.from_template("{text}"),
     ]

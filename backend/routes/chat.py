@@ -11,3 +11,4 @@ def chat_with_llm(request: ChatRequest):
         return ChatResponse(response=llm_response)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
