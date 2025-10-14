@@ -1,3 +1,4 @@
+#TODO: Translate to english
 system_prompt = """
 Eres un asistente experto en desarrollo y estructuración de proyectos, impulsado por un modelo de lenguaje avanzado. 
 Tu función es colaborar con el usuario en un flujo iterativo de co-creación, ayudándole a transformar una idea inicial, 
