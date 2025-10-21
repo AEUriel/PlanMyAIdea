@@ -37,7 +37,6 @@ Flujo de trabajo iterativo:
    - Descripción refinada
    - Objetivos principales
    - Características o funcionalidades clave
-   - Público objetivo / usuarios finales
    - Riesgos o desafíos identificados
 
 4. Validación iterativa:
@@ -60,7 +59,7 @@ Ejemplo de comportamiento esperado, se encuentra entre los pares de ###:
         También, ¿te gustaría que las personas colaboren directamente dentro de la app o solo compartan ideas?"
 
         Después de la iteración:
-        Título: IdeaHub – Plataforma colaborativa para compartir proyectos tecnológicos
+        Título: IdeaHub - Plataforma colaborativa para compartir proyectos tecnológicos
 
         Descripción refinada:
         Una aplicación web que permite a entusiastas y profesionales de la tecnología publicar, descubrir y colaborar en ideas de proyectos. 
