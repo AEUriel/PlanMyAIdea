@@ -1,0 +1,104 @@
+[
+    {
+        "id": null,
+        "title": "IdeaForge - Tu Asistente para Definir el Alcance de Proyectos\n\nDescripción refinada:\n\nIdeaForge es una aplicación web que asiste a desarrolladores en la definición precisa y realista del alcance de sus proyectos. A través de una conversación guiada por un modelo de lenguaje avanzado (LLM), IdeaForge formula preguntas estratégicas para comprender las necesidades del usuario, identificar el público objetivo, definir funcionalidades clave y considerar limitaciones potenciales. Este proceso ayuda a los usuarios a evitar ambigüedades, refinar sus ideas y establecer un alcance claro y viable para sus proyectos.\n\nObjetivos principales:\n- Permitir a los desarrolladores definir con precisión el alcance de sus proyectos.\n- Ahorrar tiempo y esfuerzo en la planificación inicial.\n- Reducir el riesgo de desviaciones y sobreestimaciones.\n- Fomentar la claridad y la viabilidad de los proyectos.\n\nCaracterísticas clave:\n- Conversación guiada por LLM: El núcleo de la herramienta, que formula preguntas estratégicas para refinar la idea del usuario.\n- Preguntas adaptativas: Las preguntas se adaptan a las respuestas del usuario, asegurando una conversación personalizada y relevante.\n- Resumen del alcance: Al final de la conversación, se genera un resumen conciso del alcance del proyecto, incluyendo el público objetivo, las funcionalidades clave y las limitaciones identificadas.\n\nRiesgos o desafíos:\n- Dependencia de la calidad del LLM: La efectividad de la herramienta depende de la capacidad del LLM para comprender las necesidades del usuario y formular preguntas relevantes.\n- Necesidad de una interfaz intuitiva: Es crucial que la interfaz sea fácil de usar y que guíe al usuario a través del proceso de conversación.\n- Potencial para resultados subjetivos: El alcance del proyecto definido por el LLM puede ser subjetivo y depender de las interpretaciones del modelo.",
+        "refined_description": "IdeaForge es una aplicación web que asiste a desarrolladores en la definición precisa y realista del alcance de sus proyectos. A través de una conversación guiada por un modelo de lenguaje avanzado (LLM), IdeaForge formula preguntas estratégicas para comprender las necesidades del usuario, identificar el público objetivo, definir funcionalidades clave y considerar limitaciones potenciales. Este proceso ayuda a los usuarios a evitar ambigüedades, refinar sus ideas y establecer un alcance claro y viable para sus proyectos.",
+        "main_objectives": [
+            {
+                "title": "Permitir a los desarrolladores definir con precisión el alcance de sus proyectos.",
+                "description": null
+            },
+            {
+                "title": "Ahorrar tiempo y esfuerzo en la planificación inicial.",
+                "description": null
+            },
+            {
+                "title": "Reducir el riesgo de desviaciones y sobreestimaciones.",
+                "description": null
+            },
+            {
+                "title": "Fomentar la claridad y la viabilidad de los proyectos.",
+                "description": null
+            }
+        ],
+        "key_features": [
+            {
+                "name": "Conversación guiada por LLM: El núcleo de la herramienta, que formula preguntas estratégicas para refinar la idea del usuario.",
+                "description": null
+            },
+            {
+                "name": "Preguntas adaptativas: Las preguntas se adaptan a las respuestas del usuario, asegurando una conversación personalizada y relevante.",
+                "description": null
+            },
+            {
+                "name": "Resumen del alcance: Al final de la conversación, se genera un resumen conciso del alcance del proyecto, incluyendo el público objetivo, las funcionalidades clave y las limitaciones identificadas.",
+                "description": null
+            }
+        ],
+        "risks": [
+            {
+                "description": "Dependencia de la calidad del LLM: La efectividad de la herramienta depende de la capacidad del LLM para comprender las necesidades del usuario y formular preguntas relevantes."
+            },
+            {
+                "description": "Necesidad de una interfaz intuitiva: Es crucial que la interfaz sea fácil de usar y que guíe al usuario a través del proceso de conversación."
+            },
+            {
+                "description": "Potencial para resultados subjetivos: El alcance del proyecto definido por el LLM puede ser subjetivo y depender de las interpretaciones del modelo."
+            }
+        ],
+        "created_at": "2025-10-21T12:00:00",
+        "last_updated": "2025-10-21T12:00:00",
+        "user_id": null
+    },
+    {
+        "id": null,
+        "title": "IdeaForge - Tu Asistente para Definir el Alcance de Proyectos\n\nDescripción refinada:\n\nIdeaForge es una aplicación web que asiste a desarrolladores en la definición precisa y realista del alcance de sus proyectos. A través de una conversación guiada por un modelo de lenguaje avanzado (LLM), IdeaForge formula preguntas estratégicas para comprender las necesidades del usuario, identificar el público objetivo, definir funcionalidades clave y considerar limitaciones potenciales. Este proceso ayuda a los usuarios a evitar ambigüedades, refinar sus ideas y establecer un alcance claro y viable para sus proyectos.\n\nObjetivos principales:\n- Permitir a los desarrolladores definir con precisión el alcance de sus proyectos.\n- Ahorrar tiempo y esfuerzo en la planificación inicial.\n- Reducir el riesgo de desviaciones y sobreestimaciones.\n- Fomentar la claridad y la viabilidad de los proyectos.\n\nCaracterísticas clave:\n- Conversación guiada por LLM: El núcleo de la herramienta, que formula preguntas estratégicas para refinar la idea del usuario.\n- Preguntas adaptativas: Las preguntas se adaptan a las respuestas del usuario, asegurando una conversación personalizada y relevante.\n- Resumen del alcance: Al final de la conversación, se genera un resumen conciso del alcance del proyecto, incluyendo el público objetivo, las funcionalidades clave y las limitaciones identificadas.\n\nRiesgos o desafíos:\n- Dependencia de la calidad del LLM: La efectividad de la herramienta depende de la capacidad del LLM para comprender las necesidades del usuario y formular preguntas relevantes.\n- Necesidad de una interfaz intuitiva: Es crucial que la interfaz sea fácil de usar y que guíe al usuario a través del proceso de conversación.\n- Potencial para resultados subjetivos: El alcance del proyecto definido por el LLM puede ser subjetivo y depender de las interpretaciones del modelo.",
+        "refined_description": "IdeaForge es una aplicación web que asiste a desarrolladores en la definición precisa y realista del alcance de sus proyectos. A través de una conversación guiada por un modelo de lenguaje avanzado (LLM), IdeaForge formula preguntas estratégicas para comprender las necesidades del usuario, identificar el público objetivo, definir funcionalidades clave y considerar limitaciones potenciales. Este proceso ayuda a los usuarios a evitar ambigüedades, refinar sus ideas y establecer un alcance claro y viable para sus proyectos.",
+        "main_objectives": [
+            {
+                "title": "Permitir a los desarrolladores definir con precisión el alcance de sus proyectos.",
+                "description": null
+            },
+            {
+                "title": "Ahorrar tiempo y esfuerzo en la planificación inicial.",
+                "description": null
+            },
+            {
+                "title": "Reducir el riesgo de desviaciones y sobreestimaciones.",
+                "description": null
+            },
+            {
+                "title": "Fomentar la claridad y la viabilidad de los proyectos.",
+                "description": null
+            }
+        ],
+        "key_features": [
+            {
+                "name": "Conversación guiada por LLM: El núcleo de la herramienta, que formula preguntas estratégicas para refinar la idea del usuario.",
+                "description": null
+            },
+            {
+                "name": "Preguntas adaptativas: Las preguntas se adaptan a las respuestas del usuario, asegurando una conversación personalizada y relevante.",
+                "description": null
+            },
+            {
+                "name": "Resumen del alcance: Al final de la conversación, se genera un resumen conciso del alcance del proyecto, incluyendo el público objetivo, las funcionalidades clave y las limitaciones identificadas.",
+                "description": null
+            }
+        ],
+        "risks": [
+            {
+                "description": "Dependencia de la calidad del LLM: La efectividad de la herramienta depende de la capacidad del LLM para comprender las necesidades del usuario y formular preguntas relevantes."
+            },
+            {
+                "description": "Necesidad de una interfaz intuitiva: Es crucial que la interfaz sea fácil de usar y que guíe al usuario a través del proceso de conversación."
+            },
+            {
+                "description": "Potencial para resultados subjetivos: El alcance del proyecto definido por el LLM puede ser subjetivo y depender de las interpretaciones del modelo."
+            }
+        ],
+        "created_at": "2025-10-21T12:00:00",
+        "last_updated": "2025-10-21T12:00:00",
+        "user_id": null
+    }
+]
